@@ -31,7 +31,7 @@ toolchain:
     docker/setup-buildx-action: f87e5991a6d7451dcb8d9637bfbc97413f497069
     googleapis/release-please-action: 45996ed1f6d02564a971a2fa1b5860e934307cf7
     kineticcafe/actions-dco: e9627100b7f566546e67cde54bfa7d3790ab649b
-    sigstore/cosign-installer: 756fe2d284c7292c4e9b62c8a28f1e5629c59532
+    sigstore/cosign-installer: 881c63bd87e38389154debd8331404ce7ca8a3ab
 
 validation:
   openbao:
