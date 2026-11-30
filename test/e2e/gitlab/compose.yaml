@@ -1,6 +1,6 @@
 services:
   gitlab:
-    image: ${E2E_GITLAB_IMAGE:-gitlab/gitlab-ce:19.6.0-ce.0@sha256:4fbd963ee9954ffeba81ba6a464ad5702006ded9e291f7fd2cbf073d0ece0b36}
+    image: ${E2E_GITLAB_IMAGE:-gitlab/gitlab-ce:19.6.2-ce.0@sha256:926ff73d53698c1e3724e65a8be5cc980bd18104f87db6d8d461c6f7a84d7bba}
     hostname: gitlab
     shm_size: "256m"
     environment:
