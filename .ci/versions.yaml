@@ -31,7 +31,7 @@ toolchain:
     docker/setup-buildx-action: f87e5991a6d7451dcb8d9637bfbc97413f497069
     googleapis/release-please-action: 45996ed1f6d02564a971a2fa1b5860e934307cf7
     kineticcafe/actions-dco: e9627100b7f566546e67cde54bfa7d3790ab649b
-    sigstore/cosign-installer: 756fe2d284c7292c4e9b62c8a28f1e5629c59532
+    sigstore/cosign-installer: 881c63bd87e38389154debd8331404ce7ca8a3ab
 
 validation:
   openbao:
@@ -40,9 +40,9 @@ validation:
     imageDigest: sha256:ba4b133eb9586630024e71a617e66f37f29cc3534cdd46a6233e098ceded8dc9
     digestStatus: pinned
   gitlab:
-    primary: "19.6.0"
-    image: gitlab/gitlab-ce:19.6.0-ce.0@sha256:4fbd963ee9954ffeba81ba6a464ad5702006ded9e291f7fd2cbf073d0ece0b36
-    imageDigest: sha256:4fbd963ee9954ffeba81ba6a464ad5702006ded9e291f7fd2cbf073d0ece0b36
+    primary: "19.6.2"
+    image: gitlab/gitlab-ce:19.6.2-ce.0@sha256:926ff73d53698c1e3724e65a8be5cc980bd18104f87db6d8d461c6f7a84d7bba
+    imageDigest: sha256:926ff73d53698c1e3724e65a8be5cc980bd18104f87db6d8d461c6f7a84d7bba
     digestStatus: pinned
   kubernetes:
     kind: "v0.31.0"
