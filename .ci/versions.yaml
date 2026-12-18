@@ -6,7 +6,7 @@ project:
   binary: openbao-plugin-secrets-sync
 
 toolchain:
-  go: "1.27.4"
+  go: "1.27.5"
   taskRunner: make
   qualityTools:
     actionlint: "1.7.11"
@@ -29,7 +29,7 @@ toolchain:
     actions/upload-artifact: cf430e030ddbb5b0abf93d22962f4752f3646cd9
     aquasecurity/setup-trivy: 81e514348e19b6112ce2a7e3ecbafe19c1e1f567
     docker/setup-buildx-action: f87e5991a6d7451dcb8d9637bfbc97413f497069
-    googleapis/release-please-action: 45996ed1f6d02564a971a2fa1b5860e934307cf7
+    googleapis/release-please-action: 668c1de704f17c706ec89857d41bc761a4835d9a
     kineticcafe/actions-dco: e4595310c8e9871bea33cdf1c9ef9b2cdb9cb3d6
     sigstore/cosign-installer: 881c63bd87e38389154debd8331404ce7ca8a3ab
 
@@ -40,9 +40,9 @@ validation:
     imageDigest: sha256:ba4b133eb9586630024e71a617e66f37f29cc3534cdd46a6233e098ceded8dc9
     digestStatus: pinned
   gitlab:
-    primary: "19.6.2"
-    image: gitlab/gitlab-ce:19.6.2-ce.0@sha256:926ff73d53698c1e3724e65a8be5cc980bd18104f87db6d8d461c6f7a84d7bba
-    imageDigest: sha256:926ff73d53698c1e3724e65a8be5cc980bd18104f87db6d8d461c6f7a84d7bba
+    primary: "19.6.3"
+    image: gitlab/gitlab-ce:19.6.3-ce.0@sha256:e77539eb7fdda954ae9abee29c893656b3e9978e123765bab4c409e742a1bc1e
+    imageDigest: sha256:e77539eb7fdda954ae9abee29c893656b3e9978e123765bab4c409e742a1bc1e
     digestStatus: pinned
   kubernetes:
     kind: "v0.31.0"
