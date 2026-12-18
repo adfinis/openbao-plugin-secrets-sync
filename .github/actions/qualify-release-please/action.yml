@@ -1,0 +1,5 @@
+name: Qualify Release Please
+description: Test the pinned distribution with a synthetic commit, manifest and GitHub API.
+runs:
+  using: node24
+  main: run.cjs
