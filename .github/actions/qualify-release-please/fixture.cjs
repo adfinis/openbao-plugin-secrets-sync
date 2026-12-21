@@ -121,7 +121,7 @@ globalThis.fetch = capture;
 
 // Bind the reviewed executable independently of the dependency lockfile.
 const digest = crypto.createHash("sha256").update(fs.readFileSync(process.argv[1])).digest("hex");
-assert.equal(digest, "c33c00d5a9202e0c0ac7a3a61577750628134eb965b924cc0c5648aab7872739");
+assert.equal(digest, "e6ef4ee669abbf0e468f98471d9d10e60ba461437978085427c121dea3f8451f");
 for (const [name, value] of Object.entries({
   token: "synthetic-token", "repo-url": repository,
   "github-api-url": origin, "github-graphql-url": origin + "/graphql",
@@ -145,6 +145,7 @@ process.once("beforeExit", (code) => {
   const [ref, changes, commit, update, pr, labels] = mutations.map(m => m.body);
   assert.deepEqual(ref, { ref: "refs/heads/" + branch, sha });
   assert.equal(changes.base_tree, tree);
+  assert.deepEqual(changes.tree.map(f => f.path).sort(), [".release-please-manifest.json", "CHANGELOG.md", "version.txt"]);
   const updated = Object.fromEntries(changes.tree.map(f => [f.path, f.content]));
   assert.equal(JSON.parse(updated[".release-please-manifest.json"])["."], "1.2.4");
   assert.match(updated["CHANGELOG.md"], /## \[1\.2\.4\][\s\S]*validate synthetic configuration[\s\S]*Previous release/);
